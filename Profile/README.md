@@ -4,7 +4,7 @@
 
 # The Iris Project
 
-The Iris Project organization maintains the Iris Virtual Machine and its ecosystem — including compilers, languages, developer tools, and runtime libraries.
+The Iris Project organization maintains the Iris Compiler & Virtual Machine and its ecosystem — including languages, developer tools, and runtime libraries.
 
 > Lightweight. Modular. Language-agnostic.
 
